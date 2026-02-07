@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "iflow-mcp_m-ahmed-elbeskeri-ultimatecodermcp"
+version = "1.0.0"
+description = "UltimateCoder MCP - Local-first automation server for developers and engineers"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [
+    {name = "m-ahmed-elbeskeri", email = "m.ahmed.elbesk@example.com"}
+]
+maintainers = [
+    {name = "IFLOW", email = "iflow@example.com"}
+]
+requires-python = ">=3.8"
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Topic :: System :: System Shells",
+]
+
+dependencies = [
+    "fastmcp>=0.1.0",
+    "pandas>=1.0.0",
+    "numpy>=1.20.0",
+    "flake8>=3.8.0",
+    "pylint>=2.8.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "pytest-cov>=3.0.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/m-ahmed-elbeskeri/ultimatecodermcp"
+Repository = "https://github.com/m-ahmed-elbeskeri/ultimatecodermcp"
+Issues = "https://github.com/m-ahmed-elbeskeri/ultimatecodermcp/issues"
+
+[project.scripts]
+ultimatecodermcp = "main:main"

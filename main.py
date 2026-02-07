@@ -802,13 +802,7 @@ def search_files(root_path: str, pattern: str) -> List[str]:
 # MCP Server & Tools
 # ---------------------------------------------------------------------
 
-mcp = FastMCP("UltimateCoder", dependencies=[
-    "fastmcp",
-    "pandas",
-    "numpy",
-    "flake8",
-    "pylint"
-])
+mcp = FastMCP("UltimateCoder")
 
 
 # ------------------- Resources ------------------- #
@@ -1025,7 +1019,6 @@ def tool_read_file(file_path: str, return_metadata: bool = False) -> str:
     except Exception as e:
         return f"Error reading file: {e}"
 
-@mcp.tool()
 @mcp.tool()
 def tool_write_file(file_path: str, content: str) -> str:
     """
@@ -1511,9 +1504,10 @@ def tool_line_python_file(file_path: str) -> str:
     """
     return line_number_python_file(file_path)
 
-# ---------------------------------------------------------------------
-# Run the FastMCP Server
-# ---------------------------------------------------------------------
+
+def main():
+    """Main entry point for running the MCP server."""
+    mcp.run()
 
 if __name__ == "__main__":
-    mcp.run()
+    main()
